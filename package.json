@@ -43,7 +43,7 @@
     "self-hosted"
   ],
   "dependencies": {
-    "hono": "^4.13.13",
+    "hono": "^4.13.23",
     "zod": "^4.4.3"
   },
   "devDependencies": {
