@@ -1,0 +1,20 @@
+{
+  "id": "bytefuel-reel-template",
+  "name": "ByteFuel reel template",
+  "mediaId": "replace-with-instagram-media-id",
+  "keyword": "LINK",
+  "openingText": "Hey! Thanks for the comment. Tap the button and I will send it over.",
+  "openingTextVariants": [
+    "Hey! Thanks for the comment. Tap the button and I will send it over.",
+    "Got your comment. Tap below and it lands in your DMs."
+  ],
+  "buttonTitle": "SEND IT",
+  "buttonPayload": "bytefuel-reel-template:confirm",
+  "dmSteps": [],
+  "deliveryText": "Here you go: https://example.com/replace-me",
+  "commentReplyText": "Sent! Check your DMs.",
+  "commentReplyTextVariants": ["Sent! Check your DMs.", "Done, it is in your DMs."],
+  "openingFailureReplyText": "I could not DM you. Check your message request settings and comment again.",
+  "followGateEnabled": true,
+  "enabled": false
+}
