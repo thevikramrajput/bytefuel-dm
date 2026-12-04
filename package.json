@@ -1,5 +1,5 @@
 {
-  "name": "ig-autodm-worker",
+  "name": "bytefuel-dm",
   "version": "0.2.0",
   "description": "Self-hosted Instagram comment-to-DM automation on Cloudflare Workers using the official Meta API.",
   "private": true,
@@ -27,7 +27,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/aldoprianandi/ig-autodm-worker.git"
+    "url": "git+https://github.com/thevikramrajput/bytefuel-dm.git"
   },
   "bugs": {
     "url": "https://github.com/aldoprianandi/ig-autodm-worker/issues"

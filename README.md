@@ -1,3 +1,11 @@
+# ByteFuel DM
+
+Comment-to-DM automation for the @bytefuel Instagram page, run on Cloudflare Workers free tier with the official Meta API.
+
+> Fork of [aldoprianandi/ig-autodm-worker](https://github.com/aldoprianandi/ig-autodm-worker) (MIT, (c) 2026 Aldo Prianandi). Original license and attribution are kept in LICENSE. ByteFuel changes: per-reel keyword campaigns, follow reminder flow, ByteFuel copy and branding. No tokens or secrets live in this repo; use `.dev.vars` locally and `wrangler secret` in production.
+
+---
+
 # IG AutoDM Worker
 
 [![CI](https://github.com/aldoprianandi/ig-autodm-worker/actions/workflows/ci.yml/badge.svg)](https://github.com/aldoprianandi/ig-autodm-worker/actions/workflows/ci.yml)
